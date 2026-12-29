@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "checkout-inspector",
+  "version": "1.0.0",
+  "description": "Check payment integration prerequisites and reconcile sanitized checkout evidence offline.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Checkout Inspector",
+        "shortDescription": "Audit checkout evidence",
+        "longDescription": "Diagnose provider setup and compare sanitized order totals, currency, status, duplicate notices and risk flags. Includes offline request previews for developers and guidance in English or Bengali. No account access, purchases, or money movement. Review free trial terms and calculate a suggested reminder time.",
+        "category": "Developer Tools",
+        "defaultPrompt": [
+          "বাংলাদেশি মার্চেন্টের জন্য Google Pay ও Link চালু করতে কী বাকি আছে?",
+          "Check an order for a currency mismatch and a duplicate notification.",
+          "ফ্রি ট্রায়ালে আজ কত দিতে হবে আর কখন নবায়ন হবে, ঝুঁকিগুলো দেখাও।"
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "developerName": "asmfarhad"
+      },
+      "review": {
+        "prompts": [
+          "বাংলাদেশি মার্চেন্টের জন্য Google Pay ও Link চালু করতে কী বাকি আছে?",
+          "Check an order for a currency mismatch and a duplicate notification.",
+          "Explain why a Wallet pass cannot confirm a payment.",
+          "Prepare a Visa Acceptance session example for a US test order.",
+          "Does a success redirect prove a subscription was activated?",
+          "ফ্রি ট্রায়ালে আজ কত দিতে হবে আর কখন নবায়ন হবে, ঝুঁকিগুলো দেখাও।"
+        ],
+        "commerce": false,
+        "commerce_description": "Offline developer diagnostics. No goods, services or subscriptions are sold."
+      },
+      "publication": {
+        "release_notes": "Initial version with provider readiness checks, synthetic request previews and evidence reconciliation."
+      }
+    }
+  },
+  "author": {
+    "name": "asmfarhad"
+  }
+}

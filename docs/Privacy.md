@@ -1,0 +1,5 @@
+# Checkout Inspector data handling
+
+The bundled plugin helper processes a small allowlist of non-sensitive facts in memory. It prints a diagnostic and opens no network connections or persistent data files. No developer telemetry is implemented. The host may process chat input and retain conversations under its own settings and policies. Send no credentials or personal information. The public issue tracker is separate from the helper.
+
+The separately run merchant toolkit submits test order fields to the selected processor. SSLCOMMERZ test orders include synthetic contact fields. The local SQLite file holds order identifiers, totals, currency, session references and state until the operator removes it. Protect it, minimize retention and delete it after reconciliation under the operator's policy. The signer reads a local key and emits a signed pass URL. The operator must protect both. This technical note applies to the published source and makes no representation about independently hosted copies.

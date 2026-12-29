@@ -1,0 +1,109 @@
+{
+  "baseline": "2026-12-29",
+  "github_files": [
+    {
+      "source": "https://github.com/sslcommerz/SSLCommerz-PHP/blob/master/lib/SslCommerzNotification.php",
+      "blob": "6e69e1153cf9471213780023851f43ebc0c24525",
+      "lines": 478
+    },
+    {
+      "source": "https://github.com/stripe-samples/checkout-one-time-payments/blob/main/server/python/server.py",
+      "blob": "a9688f80f095ce2d2fd1ff1ba1c45d8b429523bc",
+      "lines": 123
+    },
+    {
+      "source": "https://github.com/google-wallet/rest-samples/blob/main/python/demo_generic.py",
+      "blob": "e25b23301146cce579f32de5c7082219c6139280",
+      "lines": 824
+    },
+    {
+      "source": "https://github.com/google-pay/google-pay-button/blob/main/src/lib/button-manager.ts",
+      "blob": "ef2d5e09ec9506ab3e89a52f7c0e5586169c9bd3",
+      "lines": 442
+    },
+    {
+      "source": "https://github.com/google-pay/online-quickstart-web/blob/master/README.md",
+      "blob": "6675b7e810e402d3158e7e568ed245f4da1010aa",
+      "lines": 27
+    },
+    {
+      "source": "https://github.com/CyberSource/cybersource-rest-samples-python/blob/master/README.md",
+      "blob": "7ed05669bda38f5c9d30728ec5ec9ef355c16e89",
+      "lines": 220
+    },
+    {
+      "source": "https://github.com/stripe-samples/checkout-one-time-payments/blob/main/server/python/README.md",
+      "blob": "a32a5ebbf1b5dfdbb41ecf0787e10701ce148dc3",
+      "lines": 78
+    },
+    {
+      "source": "https://github.com/google-wallet/rest-samples/blob/main/python/README.md",
+      "blob": "b89386a156149269a8b1e1e2e01c5f2d306929b0",
+      "lines": 133
+    },
+    {
+      "source": "https://github.com/CyberSource/cybersource-rest-client-python/blob/master/CyberSource/api/unified_checkout_capture_context_api.py",
+      "blob": "e30d3ea755dc6da41c483382dece148ee4275eed",
+      "lines": 169
+    },
+    {
+      "source": "https://github.com/sslcommerz/SSLCommerz-PHP/blob/master/checkout_hosted.php",
+      "blob": "6c4eca4fae56a33e512e543686dfe54dcb7be08d",
+      "lines": 155
+    },
+    {
+      "source": "https://github.com/CyberSource/cybersource-rest-client-python/blob/master/CyberSource/models/generate_unified_checkout_capture_context_request.py",
+      "blob": "191fe166a3b3ab96ec1aa36bdef02ce8c93a8808",
+      "lines": 395
+    },
+    {
+      "source": "https://github.com/CyberSource/cybersource-rest-client-python/blob/master/CyberSource/api_client.py",
+      "blob": "e7e3707b3f585f6586b85379669fede4404fecbd",
+      "lines": 848
+    },
+    {
+      "source": "https://github.com/CyberSource/cybersource-rest-client-python/blob/master/CyberSource/__init__.py",
+      "blob": "0e017de14f0bad775c2fee42ed22b2dd3b2370ae",
+      "lines": 2318
+    },
+    {
+      "source": "https://github.com/CyberSource/cybersource-rest-client-python/blob/master/CyberSource/api/unified_checkout_v1_capture_context_api.py",
+      "blob": "7cf23104b589e0f6e36b0b8792f8280a714192b5",
+      "lines": 169
+    }
+  ],
+  "pages": [
+    "https://developers.openai.com/plugins/plugin-guidelines",
+    "https://developers.openai.com/plugins/deploy/submission",
+    "https://developers.openai.com/plugins/deploy/submission-errors",
+    "https://developers.openai.com/plugins/build/plugins",
+    "https://developers.google.com/pay/api/web/guides/tutorial",
+    "https://developers.google.com/pay/api/web/guides/test-and-deploy/request-prod-access",
+    "https://developers.google.com/pay/api/web/overview",
+    "https://developers.google.com/pay/issuers",
+    "https://docs.stripe.com/payments/checkout/payment-methods",
+    "https://docs.stripe.com/payments/link/checkout-link",
+    "https://docs.stripe.com/google-pay",
+    "https://docs.stripe.com/payments/cards/supported-card-brands",
+    "https://stripe.com/global",
+    "https://docs.stripe.com/api/checkout/sessions/create",
+    "https://docs.stripe.com/payments/checkout/fulfill-orders",
+    "https://docs.stripe.com/webhooks/signature",
+    "https://docs.stripe.com/api/idempotent_requests",
+    "https://developers.openai.com/commerce/guides/accept-payments",
+    "https://help.openai.com/bn-bd/articles/10421635-multicurrency-billing",
+    "https://help.openai.com/en/articles/10421635-multicurrency-billing",
+    "https://developers.openai.com/commerce/guides/overview",
+    "https://developers.openai.com/plugins/guides/product-checkout-conversion-spec?site_locale=en",
+    "https://developers.google.com/wallet/generic/web",
+    "https://sandbox.sslcommerz.com/docs",
+    "https://sandbox.sslcommerz.com/doc/v4/order-query.html",
+    "https://sandbox.sslcommerz.com/doc/v4/order-validation.html",
+    "https://na-gateway.mastercard.com/api/documentation/apiDocumentation/rest-json/version/100/operation/Hosted%20Checkout%3A%20Initiate%20Checkout.html?locale=zh_CN",
+    "https://test-gateway.mastercard.com/api/documentation/integrationGuidelines/supportedFeatures/pickAdditionalFunctionality/authentication/api/documentation/apiDocumentation/rest-json/version/45/operation/Transaction%3A%20%20Retrieve%20Order.html?locale=en_US",
+    "https://developer.visaacceptance.com/docs/cybs/en-us/unified-checkout/developer/all/rest/unified-checkout/uc-qs-intro/uc-qsg-step2.html",
+    "https://developer.visaacceptance.com/docs/vas/en-us/unified-checkout/developer/all/rest/unified-checkout.html",
+    "https://support.google.com/googleplay/answer/2476088?hl=en",
+    "https://help.openai.com/en/articles/8381046-chatgpt-promotional-subscriptionsfree-trial-invites-faq"
+  ]
+}
